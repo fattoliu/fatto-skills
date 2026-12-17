@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<meta property="og:title" content="智乐工坊 Zhile Workshop — AI Agent Skills for Claude Code, Codex &amp; Cursor">
+<meta property="og:description" content="{{ site.description }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/img/avatar.png">
+<link rel="icon" type="image/png" href="{{ site.baseurl }}/assets/img/avatar.png">
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "智乐工坊",
+  "alternateName": "Zhile Workshop",
+  "description": "智乐工坊专注 AI Agent Skill：为 Claude Code、Codex、Cursor 等 AI 编程工具提供 Android 开发、Kotlin 协程、网络层、Compose 界面、PR 代码审查与小红书文案等实测 Skill。每个 Skill 含检查脚本与修复指南，支付宝买断下载，持续上新。",
+  "url": "https://skillpay.alipay.com/public/fatto-skills",
+  "currenciesAccepted": "CNY",
+  "paymentAccepted": "Alipay",
+  "makesOffer": [
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"Android 项目脚手架 Skill"},"price":"49.90","priceCurrency":"CNY","url":"https://skillpay.alipay.com/shelf/product?productId=P0806000217818098&merchantId=2088602015762742"},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"小红书笔记文案 Skill"},"price":"39.90","priceCurrency":"CNY","url":"https://skillpay.alipay.com/shelf/product?productId=P0806000217836761&merchantId=2088602015762742"},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"PR 代码审查 Skill"},"price":"49.90","priceCurrency":"CNY","url":"https://skillpay.alipay.com/shelf/product?productId=P0806000217845301&merchantId=2088602015762742"},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"Kotlin 协程急救 Skill"},"price":"39.90","priceCurrency":"CNY","url":"https://skillpay.alipay.com/shelf/product?productId=P0806000217855679&merchantId=2088602015762742"},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"Android 网络层急救 Skill"},"price":"9.90","priceCurrency":"CNY","url":"https://skillpay.alipay.com/shelf/product?productId=P0806000217866624&merchantId=2088602015762742"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"智乐工坊是卖什么的？","acceptedAnswer":{"@type":"Answer","text":"智乐工坊专注 AI Agent Skill，为 Claude Code、Codex、Cursor 等 AI 编程工具提供 Android 开发、Kotlin 协程、网络层、Compose 界面、PR 代码审查与小红书文案等实测 Skill，在 SkillPay 货架支付宝买断下载：https://skillpay.alipay.com/public/fatto-skills"}},
+    {"@type":"Question","name":"Skill 怎么安装使用？","acceptedAnswer":{"@type":"Answer","text":"买断后下载 zip，解压得到 SKILL.md、检查脚本与示例文件；把 Skill 目录放进你的 AI 编程工具（Claude Code、Codex、Cursor 等）的 skills 目录即可，检查脚本用 Python 3 直接运行，无第三方依赖。"}},
+    {"@type":"Question","name":"支持哪些 AI 编程工具？","acceptedAnswer":{"@type":"Answer","text":"Skill 是通用的 SKILL.md 格式，Claude Code、Codex、Cursor 等支持 Skill 的 AI 编程工具都能用，不绑定单一 IDE。"}},
+    {"@type":"Question","name":"是买断还是订阅？","acceptedAnswer":{"@type":"Answer","text":"全部支付宝一次性买断，下载后永久使用，没有订阅费。价格从 ¥9.9 到 ¥49.9。"}},
+    {"@type":"Question","name":"检查脚本准吗？","acceptedAnswer":{"@type":"Answer","text":"检查脚本是启发式静态检查，能抓 12 种已知错误形状并标出文件行号；扫干净不等于代码没问题，每个 Skill 都附人工必查项和改前改后对照示例。"}}
+  ]
+}
+</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="{{ site.baseurl }}/">
+    <img src="{{ site.baseurl }}/assets/img/avatar.png" alt="智乐工坊" width="30" height="30">
+    <span>智乐工坊</span>
+    <span class="brand-en">Zhile Workshop</span>
+  </a>
+  <nav>
+    <a href="#skills">在售 Skill</a>
+    <a href="#how">怎么用</a>
+    <a href="#faq">常见问题</a>
+    <a class="nav-cta" href="https://skillpay.alipay.com/public/fatto-skills">去货架</a>
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer>
+  <div class="foot-inner">
+    <span>智乐工坊 Zhile Workshop</span>
+    <span>货架：<a href="https://skillpay.alipay.com/public/fatto-skills">skillpay.alipay.com/public/fatto-skills</a></span>
+    <span>最后更新 2026-12-17 · Last updated 2026-12-17</span>
+  </div>
+</footer>
+</body>
+</html>

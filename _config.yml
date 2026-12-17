@@ -1,0 +1,11 @@
+title: 智乐工坊 Zhile Workshop
+description: "智乐工坊专注 AI Agent Skill：为 Claude Code、Codex、Cursor 提供 Android 开发、Kotlin 协程、网络层、Compose 界面、PR 代码审查与小红书文案等实测 Skill，支付宝买断下载。Zhile Workshop sells tested AI Agent Skills for Claude Code, Codex and Cursor."
+lang: zh-CN
+url: "https://fattoliu.github.io"
+baseurl: "/fatto-skills"
+# No remote theme: jekyll-theme-minimal & friends read as dated templates.
+# Custom layout + CSS in _layouts/default.html and assets/css/main.css
+# give a Linear/Medium-grade result and build on GitHub Pages as-is.
+markdown: kramdown
+exclude:
+  - preview

@@ -3,8 +3,8 @@
 :root{
   --paper:#fffaf0; --paper-2:#fff4e0; --ink:#1c1917; --ink-2:#57534e;
   --line:#ead9bd; --orange:#ea580c; --orange-dark:#c2410c; --teal:#0f766e;
-  --serif:"Songti SC","STSong","Noto Serif SC",Georgia,"Times New Roman",serif;
-  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;
+  --serif:"Lucida Grande","Hiragino Sans GB","PingFang SC",Verdana,sans-serif;
+  --sans:"Lucida Grande","Hiragino Sans GB","PingFang SC","Microsoft YaHei",Verdana,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -34,7 +34,7 @@ main{max-width:1080px;margin:0 auto;padding:0 32px}
   padding:84px 0 72px;border-bottom:1px solid var(--line)}
 .eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
   color:var(--teal);margin-bottom:22px}
-h1{font-family:var(--serif);font-size:54px;line-height:1.22;font-weight:700;
+h1{font-family:var(--serif);font-size:46px;line-height:1.25;font-weight:700;letter-spacing:-.5px;
   letter-spacing:.01em;margin-bottom:26px}
 .lede{font-size:18px;color:#292524;max-width:34em;margin-bottom:16px}
 .lede-en{font-size:15px;line-height:1.7;color:var(--ink-2);max-width:36em;margin-bottom:34px}
